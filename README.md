@@ -36,6 +36,8 @@ toute personne qui veut aller au-delà des explications de surface.
 | 04 | [`notebook_04-Discounting.ipynb`](./notebook_04-discounting.ipynb) | Actualisation et taux |
 | 05 | [`notebook_05-Forex.ipynb`](./notebook_05-forex.ipynb) | Forex (Forward/Spot) |
 | 06 | [`notebook_06-Bonds.ipynb`](./notebook_06-bonds.ipynb) | Bonds (Price/Yield/YTM) |
+| 07 | [`notebook_07-duration.ipynb`](./notebook_07-duration.ipynb) | Duration (Macaulay/DV01) |
+
 ---
 
 ## 🚀 Comment utiliser ces notebooks
